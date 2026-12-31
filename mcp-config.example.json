@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "meek-cloud-review": {
+      "command": "/absolute/path/to/.venv/bin/python",
+      "args": ["/absolute/path/to/cloud_router.py"]
+    },
+    "meek-local-ai": {
+      "command": "/absolute/path/to/local-ai-router/.venv/bin/python",
+      "args": ["/absolute/path/to/local-ai-router/router.py"]
+    }
+  }
+}

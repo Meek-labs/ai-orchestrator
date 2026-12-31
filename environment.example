@@ -1,0 +1,8 @@
+# Reference variable names ONLY. Configure secrets in your local secret store.
+# Cloud usage is disabled until explicitly enabled.
+ORCHESTRATOR_CLOUD_ENABLED=0
+ORCHESTRATOR_ABACUS_MODELS=
+ORCHESTRATOR_OPENROUTER_MODELS=
+# ORCHESTRATOR_ABACUS_API_KEY and ORCHESTRATOR_OPENROUTER_API_KEY:
+# set securely in the connector process environment; never commit values.
+ORCHESTRATOR_OPENROUTER_REQUIRE_ZDR=0

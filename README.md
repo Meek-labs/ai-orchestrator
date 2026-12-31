@@ -1,13 +1,13 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://meek-labs.github.io/brand/meek-labs-dark-banner.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://meek-labs.github.io/brand/meek-labs-light-banner.png">
-  <img alt="Meek Labs — Engineering Technology." src="https://meek-labs.github.io/brand/meek-labs-dark-banner.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://meek-labs.pages.dev/brand/meek-labs-dark-banner.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://meek-labs.pages.dev/brand/meek-labs-light-banner.png">
+  <img alt="Meek Labs — Engineering Technology." src="https://meek-labs.pages.dev/brand/meek-labs-dark-banner.png" width="100%">
 </picture>
 
 # AI Orchestrator
 **Meek Labs · Engineering Technology. · v0.1.0 documentation and starter-kit preview · MIT**
 
-[Project website](https://meek-labs.github.io/projects/ai-orchestrator/) · [Releases](https://github.com/Meek-labs/ai-orchestrator/releases) · [Report an issue](https://github.com/Meek-labs/ai-orchestrator/issues) · [Contributing](CONTRIBUTING.md)
+[Project website](https://meek-labs.pages.dev/projects/ai-orchestrator/) · [Releases](https://github.com/Meek-labs/ai-orchestrator/releases) · [Report an issue](https://github.com/Meek-labs/ai-orchestrator/issues) · [Contributing](CONTRIBUTING.md)
 
 > **Public preview v0.1.0** — AI Engineering. This is the canonical source repository. Clone it with `git clone https://github.com/Meek-labs/ai-orchestrator.git`, or download the original platform/starter-kit archives from [GitHub Releases](https://github.com/Meek-labs/ai-orchestrator/releases). The original website downloads remain available.
 
